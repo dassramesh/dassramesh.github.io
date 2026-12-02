@@ -342,7 +342,18 @@ nav ul a:hover {
     padding: 32px;
     border-radius: 10px;
     max-width: 850px;
+    margin-bottom: 30px;
     box-shadow: 0 8px 25px rgba(32, 43, 39, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project:last-child {
+    margin-bottom: 0;
+}
+
+.project:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(32, 43, 39, 0.08);
 }
 
 .project-top {
@@ -402,12 +413,30 @@ nav ul a:hover {
     font-weight: bold;
 }
 
-.project-note {
-    margin-top: 22px;
-    padding-top: 15px;
+/* PROJECT LINKS */
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+    padding-top: 18px;
     border-top: 1px solid var(--border);
+}
+
+.project-links a {
+    display: inline-block;
+    background: var(--dark);
+    color: white;
+    padding: 9px 20px;
+    border-radius: 5px;
+    text-decoration: none;
     font-size: 13px;
-    font-style: italic;
+    font-weight: bold;
+}
+
+.project-links a:hover {
+    background: var(--green);
 }
 
 
@@ -525,6 +554,7 @@ footer {
 
     .project {
         padding: 23px;
+        margin-bottom: 24px;
     }
 
     .project h3 {
